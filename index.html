@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Profile - CodingCamp</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo"><strong>MY-WEB</strong></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#profile">Our Profile</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#message">Message Us</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <h1 id="welcome-text">Hi Harfi, Welcome To Website</h1>
+        <p>Ini adalah website latihan pertama</p>
+    </header>
+
+    <section id="profile" class="section">
+        <h2>Our Profile</h2>
+        <div class="profile-container">
+            <div class="banner-placeholder">1366x578</div>
+            <div class="content-text">
+                <h3>About the Company</h3>
+                <p>Kami adalah tim profesional yang berfokus pada solusi teknik dan pengembangan infrastruktur.</p>
+                <h3>Vision & Mission</h3>
+                <p>Memberikan hasil terbaik dengan akurasi tinggi sesuai standar industri.</p>
+            </div>
+        </div>
+        
+        <div class="headquarters">
+            <h3>Our Headquarter</h3>
+            <div class="hq-list">
+                <div class="hq-item"><div class="circle"></div><p>Jakarta</p></div>
+                <div class="hq-item"><div class="circle"></div><p>Bandung</p></div>
+                <div class="hq-item"><div class="circle"></div><p>Surabaya</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="message" class="section">
+        <div class="form-container">
+            <div class="form-box">
+                <h2>Message Us</h2>
+                <form id="message-form">
+                    <div class="input-group">
+                        <label>Nama</label>
+                        <input type="text" id="name-input" placeholder="Nama" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Tanggal Lahir</label>
+                        <input type="date" id="birth-date" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Jenis Kelamin</label>
+                        <div class="radio-group">
+                            <input type="radio" name="gender" value="Laki-Laki" checked> Laki-Laki
+                            <input type="radio" name="gender" value="Perempuan"> Perempuan
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label>Pesan</label>
+                        <textarea id="message-text" rows="4" placeholder="Pesan" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Submit</button>
+                </form>
+            </div>
+
+            <div id="result-box" class="result-box">
+                <p><strong>Current time:</strong> <span id="current-time"></span></p>
+                <div id="output-data">
+                    <p><b>Nama:</b> -</p>
+                    <p><b>Tanggal Lahir:</b> -</p>
+                    <p><b>Jenis Kelamin:</b> -</p>
+                    <p><b>Pesan:</b> -</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>Created By RevoU</footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
